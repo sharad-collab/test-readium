@@ -1,0 +1,28 @@
+{
+  "@context": "https://readium.org/webpub-manifest/context.jsonld",
+  "metadata": {
+    "title": "Demo Audio Book",
+    "author": "Demo Author",
+    "language": "en"
+  },
+  "readingOrder": [
+    {
+      "href": "content/chapter1.html",
+      "type": "application/xhtml+xml"
+    },
+    {
+      "href": "content/chapter2.html",
+      "type": "application/xhtml+xml"
+    }
+  ],
+  "resources": [
+    {
+      "href": "audio/chapter1.mp3",
+      "type": "audio/mpeg"
+    },
+    {
+      "href": "audio/chapter2.mp3",
+      "type": "audio/mpeg"
+    }
+  ]
+}
